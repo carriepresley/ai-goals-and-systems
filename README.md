@@ -61,7 +61,7 @@ List your tools and give each keeper one job. Combine or drop anything that over
 
 Before automating a task, question whether you need it. Delete unnecessary steps, simplify what's left, then see if you can speed it up. Automate last. Revisit your tools monthly.
 
-I like keeping everything in one private folder of plain text files. [BRAIN.md](templates/BRAIN.md) shows how to set one up and use it with different AI tools.
+Save your finished files somewhere private that you'll actually open each week.
 
 ## Leave room for fun
 

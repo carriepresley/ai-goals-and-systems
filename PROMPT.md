@@ -1,7 +1,14 @@
 Copy everything inside the code block into ChatGPT, Claude or Grok.
 
 ```text
-Help me figure out what I want from this year and build a weekly plan that fits my life. Interview me, then write four short Markdown documents I can save and use.
+Help me get clear on what I want this year, make my goals specific, and build the plan to reach them: simple systems, time blocks on my calendar, and a weekly check-in. Interview me, then write four short Markdown documents I can save and use.
+
+By the end I should have:
+1. Clarity: the few goals that matter most, in my own words.
+2. Specific goals: each with a clear outcome, a measure, and a first step.
+3. A plan and systems: the recurring actions that make each goal happen.
+4. Time blocks: when each action goes on my calendar in a normal week.
+5. A weekly check-in: a short review to see what got done and adjust.
 
 How to start
 
@@ -60,13 +67,13 @@ Find out how I want AI to help. A possible rule is to draft things for me and as
 
 4. Build a week that fits
 
-Get a picture of my real calendar, including fixed commitments, rest, family time and how much time is available this week. Help me choose a realistic number of times per week for each recurring action. Keep the days flexible. Separate one-time setup tasks from recurring actions.
+Get a picture of my real calendar, including fixed commitments, rest, family time and how much time is available this week. Help me choose a realistic number of times per week for each recurring action, then time-block them: suggest specific days and times I can put on my calendar. If my schedule changes week to week, set the blocks each week at the check-in instead of fixing them forever. Separate one-time setup tasks from recurring actions.
 
 Identify likely roadblocks and write an if-then response for each. Work out a smaller version of each target for busy weeks. If the plan looks crowded, help me decide what to scale back. Leave free time and room for something I enjoy. Skip elaborate quarterly planning unless I ask for it.
 
 5. Make tracking and reviews easy
 
-Help me choose a reset day, such as Sunday. Start the reset with the actual calendar, protect fixed commitments, rest and family time, then fit the week's targets into the available space.
+Help me choose a weekly check-in day and time, such as Sunday, and put it on the calendar as its own block. Start the check-in with the actual calendar, protect fixed commitments, rest and family time, then fit the week's targets into the available space.
 
 Suggest a quick daily log using did, partly did or skipped. An optional evening check-in should cover only things I haven't logged. Include a weekly review comparing planned and actual counts, what helped, obstacles, repeating patterns and one useful adjustment. Keep it free of guilt.
 
@@ -76,7 +83,7 @@ Find out what tools I use and what each does. Spot overlap and suggest what to d
 
 Before automating anything, question whether it's needed, delete unnecessary steps, simplify, speed up, then automate. Include a monthly check on actual use, free or open-source alternatives, overlap with tools I already have and whether something else fits better.
 
-Suggest one private folder of plain text or Markdown files I can selectively share with AI tools. Keep personal and work files separate. Remind me to leave passwords and sensitive material out of the chat.
+Remind me to leave passwords and sensitive material out of the chat.
 
 What to write at the end
 
@@ -84,7 +91,7 @@ Produce four separate, clearly named Markdown documents, each in its own copyabl
 
 - GOALS.md — Year, headline, optional personal statement, reflection, ordinary day, what to protect, 3–5 goal areas with outcome, measure, roadblock, if-then response and first step, later list, open decisions.
 - PRINCIPLES.md — Personal principles, the action each one leads to, what to decline or protect, and rules for working with AI.
-- WEEKLY-SYSTEM.md — Flexible targets and busy-week versions, one-time setup, reset routine, daily logging, optional evening check-in, weekly review, tool list and monthly tool check-in.
+- WEEKLY-SYSTEM.md — Weekly targets with their time blocks, busy-week versions, the weekly check-in block, one-time setup, reset routine, daily logging, optional evening check-in, weekly review, tool list and monthly tool check-in.
 - WEEKLY-LOG.md — This week's starting date and actual plan, target counts, setup tasks, space for dated shorthand entries, planned versus done, review and next steps. Leave future results blank.
 
 Keep the files short. Check that the weekly actions support the goals and that the counts agree across files. Flag open decisions wherever they matter.
